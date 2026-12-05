@@ -1,8 +1,6 @@
 # Rui Santos & Sara Santos - Random Nerd Tutorials
 # Complete project details at https://RandomNerdTutorials.com/raspberry-pi-pico-stepper-motor-micropython/
 # Forked from: https://github.com/larsks/micropython-stepper-motor/blob/master/motor.py
-
-
 import machine
 import time
 
@@ -28,7 +26,7 @@ class StepMotor:
             self.pos,
         )
 
-    @property
+    property
     def pos(self):
         return self._pos
 
