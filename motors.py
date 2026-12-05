@@ -42,7 +42,7 @@ stepper = stepmotor.FullStepMotor.frompins(
 # =========================
 # Variables
 # =========================
-step_position = 0
+step_position = 0 #variable pour mémoriser la position du stepper
 dead_zone = 5000 # Zone morte pour le joystick 
 
 while True:
